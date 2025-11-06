@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViajesLowcost</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">ViajesLowCost</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#interes">Actividades de interés</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h1>Descubre tus próximos viajes con ViajesLowcost</h1>
+        <p>Viajes inolvidables a los mejores destinos al mejor precio</p>
+        <button onclick="document.getElementById('destinos').scrollIntoView({behavior:'smooth'})">Explorar destinos</button>
+    </section>
+
+    <section id="destinos" class="destinos">
+        <h2>Destinos Populares</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/07/03/1c/9c.jpg" alt="París">
+                <h3>París</h3>
+                <p>La ciudad del amor, con la Torre Eiffel, museos y gastronomía de clase mundial.</p>
+            </div>
+            <div class="card">
+                <img src="https://imagenes.elpais.com/resizer/v2/MPEDLDCHGBQ5QHIS7AHNLKSTQI.jpg?auth=7e32c4f6b1a0d307f46fcf78714de6cb5844e5f1f56456ee89a055cf225df782&width=414" alt="Tokio">
+                <h3>Tokio</h3>
+                <p>Mezcla de tradición y modernidad, templos antiguos y la tecnología más avanzada.</p>
+            </div>
+            <div class="card">
+                <img src="https://media.iatiseguros.com/wp-content/uploads/2018/05/04005529/bali-que-hacer-Templo-Ulun-Danu.jpg" alt="Bali">
+                <h3>Bali</h3>
+                <p>Playas paradisíacas, templos y paisajes tropicales para desconectar del mundo.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="interes" class="interes">
+        <h2>Actividades de interés</h2>
+        <div class="interes-list">
+            <div class="interes-item">
+                <h3>Monumentos y arquitectura</h3>
+                <p>Desde la Torre Eiffel en París hasta templos en Tokio y los templos de Bali.</p>
+            </div>
+            <div class="interes-item">
+                <h3>Gastronomía</h3>
+                <p>Prueba la cocina local de cada destino y vive experiencias culinarias únicas.</p>
+            </div>
+            <div class="interes-item">
+                <h3>Actividades y tours</h3>
+                <p>Excursiones, visitas guiadas y aventuras para todos los gustos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+        <form id="formulario">
+            <input type="text" id="nombre" placeholder="Nombre" required>
+            <input type="email" id="email" placeholder="Correo electrónico" required>
+            <input type="text" id="destino" placeholder="Destino deseado">
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="mensaje"></p>
+    </section>
+
+    <footer>
+        <p>© 2025 ViajesLowcosts. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
